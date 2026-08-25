@@ -1,0 +1,13 @@
+version: 1.18.23
+files:
+  - url: opencode-desktop-linux-arm64.AppImage
+    sha512: vjmcjYOxngTJDk57j1Q9c9olowfNUBrd5XXl9oBBnONN8SV20eqUfQ354lDFqhfD0J50kjpwsl/kj09MafDngA==
+    size: 157469576
+    blockMapSize: 165588
+  - url: opencode-desktop-linux-arm64.deb
+    sha512: qbHsUJNIibiZ9rUi3yj5Fz0gYrSzweRC/bzZwWl6YTfyBII4CYGkfUrUCUrncJFR3H+8e/vAlfS2mtKc4LxQgA==
+    size: 116326200
+  - url: opencode-desktop-linux-aarch64.rpm
+    sha512: CR39SxY7FY06EI9VQO0fbMpPhI6d0FNc/F5JXqtrEa8zaCInZtHZdx4iHH36gUKDnAimoxV7I/F8GwHtsnbXKg==
+    size: 100075441
+releaseDate: '2026-08-25T06:24:10.749Z'
